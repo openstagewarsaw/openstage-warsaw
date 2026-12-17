@@ -41,3 +41,12 @@ Wymagany Node.js 20.9 lub nowszy.
 
 ## Uwagi
 To jest przygotowany kod projektu, nie wdrożona publicznie strona. Nie utworzono jeszcze konta/projektu Sanity, hostingu ani konfiguracji DNS — wymagają dostępu właściciela.
+
+
+## Regulacja układu sekcji głównej (Hero)
+
+Po wdrożeniu otwórz panel Sanity pod adresem `/studio` i wybierz dokument **Ustawienia strony**. W grupie **Wygląd – sekcja główna** można regulować położenie nagłówka, jego szerokość oraz szerokość logo osobno dla komputera i telefonu. Po zmianach kliknij **Publish**. Strona odświeża treść z Sanity zgodnie z ustawionym revalidate.
+
+Ustawienia te nie zmieniają kodu ani pozostałych sekcji. Wartości domyślne są zastosowane, jeśli pola nie zostały jeszcze ustawione.
+
+Uwaga: panel oferuje kontrolki liczbowe z zakresem. To nie jest edytor typu przeciągnij-i-upuść ani podgląd na żywo; zmiany są widoczne na stronie po opublikowaniu dokumentu.
